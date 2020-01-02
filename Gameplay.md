@@ -1,5 +1,3 @@
-# Bem-vindo à wiki de Tradeland!
-
 ## Interface
 
 Ao abrir o jogo, o menu principal irá aparecer.
